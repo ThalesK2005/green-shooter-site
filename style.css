@@ -1,0 +1,171 @@
+body{
+    background-color: black;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    font-family: "Inter", sans-serif;
+    
+}
+
+.tela-principal{
+     background-color: rgba(3, 60, 29, 0.307);
+    width: 1250px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    color: #00FF2F;
+    width: 100%;
+    background-color: rgb(3, 37, 18);
+    
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.header-direita{
+    display: flex;
+    align-items: center;
+    
+    width: 40%;
+    
+}
+
+ul{
+    display: flex;
+     justify-content: space-around;
+     width: 100%;
+     text-decoration: none;
+     list-style: none;
+     
+}
+
+a{
+    text-decoration: none;
+    color: #00FF2F;
+    font-size: larger;
+    font-family: "Inter", sans-serif;
+}
+.header-esquerda{
+    font-family: "Inter", sans-serif;
+}
+
+.inicio{
+    
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.texto-inicio{
+margin-top: 5%;
+width: 80%;
+height: auto;
+}
+p{
+    text-align: center;
+    font-size: 28px;
+    font-family: "Inter", sans-serif;
+    color: white;
+    font-weight: 200;
+}
+
+.imagens{
+    
+    display: flex;
+    
+    flex-direction: column;
+    
+    gap: 10px;
+}
+.img1,.img2{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    
+}
+img{
+    width: 50%;
+    background-color: #000D06;
+}
+
+.sobre{
+    
+    
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+h1{
+    color: #00FF2F;
+    font-size: 30px;
+}
+
+
+.titulo-download{
+    
+    text-align: center;
+}
+
+.ul-download{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+    
+    margin-left: 14%;
+    width: auto;
+}
+
+.conteudo-download{
+    display: flex;
+}
+
+.botao-download{
+    
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-download{
+    text-decoration:underline ;
+     font-size: 30px;
+     
+     padding: 20px;
+     border-radius: 20px;
+     
+}
+
+span{
+    color: #00FF2F;
+    font-weight: bold;
+}
+
+.li-download{
+    font-weight: 200;
+    color: white;
+}
+.titulo-requisitos{
+    
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+footer{
+    background-color: red;
+}
